@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CarDealership.API/CarDealership.API.csproj" />
+  <Project Path="CarDealership.Client/CarDealership.Client.csproj" />
+</Solution>

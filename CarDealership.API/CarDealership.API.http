@@ -1,0 +1,26 @@
+@CarDealership_API_HostAddress = https://localhost:7028
+
+POST {{CarDealership_API_HostAddress}}/Car
+Content-Type: application/json
+
+{
+  "brand": "Toyota",
+  "model": "Camry",
+  "year": 2024,
+  "price": 3500000,
+  "color": "White"
+}
+
+PUT https://localhost:7028/Car/373f3c1e-f7d0-4f75-94e3-c95bb441f8b6
+Content-Type: application/json
+
+{
+  "brand": "BMW",
+  "model": "X5 M",
+  "year": 2023,
+  "price": 8000000,
+  "color": "Black"
+}
+
+
+DELETE https://localhost:7028/Car/373f3c1e-f7d0-4f75-94e3-c95bb441f8b6
